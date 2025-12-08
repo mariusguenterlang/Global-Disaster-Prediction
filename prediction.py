@@ -1,6 +1,8 @@
 import pandas as pd
+import tensorflow as tf
 from sklearn.preprocessing import LabelEncoder
 from sklearn.preprocessing import StandardScaler
+#from tensorflow.keras.layers import Input, Dense
 
 PATH = "/Users/marius/Downloads/global_disaster_response_2018_2024.csv"
 df = pd.read_csv(PATH)
