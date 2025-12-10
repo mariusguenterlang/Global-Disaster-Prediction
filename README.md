@@ -16,3 +16,5 @@ Outputs:
 2. Next severity index
 3. Next economic loss, casualties, etc.
 
+Architecture:
+- soft parameter sharing; LSTM is the common layer before handing the output to task-specific layers
